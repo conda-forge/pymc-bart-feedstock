@@ -25,7 +25,8 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - pymc >=6.0.0,<7.0.0
+    - pymc >=6.3.0,<7.0.0
+    - bartrs >=0.4.0
     - arviz-stats >=1.1.0,<2.0.0
     - numba
     - matplotlib-base
